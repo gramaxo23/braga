@@ -1,0 +1,5 @@
+# Redirect legacy /braga route to canonical homepage
+/braga                /                           301!
+
+# Return real 404 for unknown / removed routes
+/*                    /404.html                   404

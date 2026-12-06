@@ -1,0 +1,17 @@
+{
+  "name": "Topógrafo Braga — Levantamentos Topográficos e Medição",
+  "short_name": "Topógrafo Braga",
+  "description": "Gabinete de topografia em Braga (R. do Raio, 4700-920 Braga). Levantamentos topográficos ETRS89, implantação de obra, retificação de áreas, BUPi e partilhas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f2942",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
